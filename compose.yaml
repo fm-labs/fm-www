@@ -1,0 +1,8 @@
+services:
+  nginx:
+    image: nginx:latest
+    restart: always
+    volumes:
+      - ./www:/usr/share/nginx/html:ro
+    expose:
+      - "80"

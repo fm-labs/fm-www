@@ -1,8 +1,8 @@
 services:
   nginx:
-    image: nginx:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
     restart: always
-    volumes:
-      - ./www:/usr/share/nginx/html:ro
     expose:
       - "80"
